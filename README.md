@@ -1,5 +1,9 @@
 # Corgi Astronaut Slurping Ramen in Zero Gravity
 
+[![make.fun](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
+[![rank](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/pimeen-cloud/corgi-20261223-entry/rank.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8/pimeen-cloud/corgi-20261223-entry/reward.svg)](https://make.fun/bounty/u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8)
+
 A make.fun bounty entry: one original picture of a cheerful corgi in a tiny
 astronaut suit, floating beside a round window over Earth, slurping instant
 ramen with chopsticks while the noodles, broth droplets, a boiled egg, a
